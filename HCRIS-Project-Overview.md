@@ -5,9 +5,10 @@ The purpose of this project is to provide an easy-to-use Python package that cre
 1. Update database build functions (load, HCRISDatabase, and supporting) given downloaded data.
 1. Update extract function and supporting.
 1. Add check_update ability.
-1. Add data download functionality.
+1. Add data download (and erase at end) functionality.
 1. Incorporate selective database overwrite into load.
 1. Publish Python package.
+1. Possible extension: other public CMS data.
 
 
 # Package Structure
