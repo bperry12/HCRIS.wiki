@@ -22,6 +22,7 @@ This function finds which CMS files have been updated (re-released) since the la
  - list of out-of-date files
 
 ### Pseudo Code
+ - create MySQL connection if not given as argument
  - fetch list of revisions
  - pull data on last updates from CMS
  - compare lists
@@ -37,6 +38,7 @@ This function loads data downloaded from CMS website into MySQL database(s).
  - Updated MySQL database(s)
 
 ### Pseudo Code
+ - create MySQL connection if not given as argument
 <pre><code>if database not exists:  
     create database (optional name input)  
 files = hcris.check_update(connection)
@@ -55,7 +57,7 @@ This function extracts data from an existing MySQL database of public CMS data i
  - CSV with extract data
 
 ### Pseudo Code
- - check for MySQL server
+ - create MySQL connection if not given as argument
  - check if database exists
     - if no throw error with setup instructions
  - check if data is up to date (maybe optional if not fast)
@@ -64,7 +66,22 @@ This function extracts data from an existing MySQL database of public CMS data i
  - select data (MySQL command)
  - save to CSV (MySQL command)
 
-
-
 ## HCRISDatabase
+This class object is a Python connection to a MySQL database and set of methods to operate on that database.
+
+### Attributes
+ - name = name of databases
+ - conn = connection (using mysql.connector package)
+ - cursor = MySQL connection script executor
+
+### Methods
+ - connect: activates connection
+ - create: creates new database
+ - load: loads CSV data into database (workhorse for hcris.load command)
+ - export: extracts data from database (workhorse for hcris.extract command)
+ - close: terminates connection
+
 ## Supporting Functions
+ - hcris.helper.load_file
+ - hcris.helper.fetch_last_updates
+ - hcris.helper.download
