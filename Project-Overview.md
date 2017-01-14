@@ -1,5 +1,8 @@
 # Purpose
-The purpose of this project is to provide an easy-to-use Python package that creates extracts of public CMS data.
+The purpose of this project is to provide an easy-to-use Python package and website that creates extracts of public health care data available through the Center for Medicare and Medicaid Services (CMS). Though many health care data are confidential, CMS publishes a staggering amount of publicly available resources each year. Included in these data releases are information gathered from hospital cost reports. These reports are submitted annually by all healthcare providers (e.g. hospitals, clinics, home health agencies, etc.) that are reimbursed through the Medicare program, and thus cover nearly the universe of American facilities. In the reports the providers must detail financial and operational information.
+
+# Programming
+The primary language for this project is Python. MySQL scripting is used to interact with the database on the back end of the software. HTML and/or Java may be used in creating a web-based interface.
 
 # Project Phases
 1. Update database build functions (load, HCRISDatabase, and supporting) given downloaded data.
